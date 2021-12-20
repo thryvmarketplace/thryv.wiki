@@ -1,6 +1,0 @@
-Introduction
-Business
-Client
-Client API
-Authentication
-Platform
